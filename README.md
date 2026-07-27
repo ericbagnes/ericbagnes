@@ -2,9 +2,11 @@
 
 Founder of [DigiPrime](https://digiprime.ai) — AI automation systems for small businesses — and of Digitize Services, a virtual-assistant staffing agency. I design and build agentic operations systems: the kind that read an inbound message, decide what it actually needs, hand the deterministic parts to code, and only route judgment calls to a model where judgment is genuinely required.
 
-## Featured build
+## Featured builds
 
-**[agentic-ops-os](https://github.com/ericbagnes/agentic-ops-os)** — a working, end-to-end agentic operations pipeline, built as a case study rather than a slide deck. Inbound message → classification → knowledge-base retrieval → drafted reply → deterministic risk/approval gate → status tracking → audit log → eval suite → analytics dashboard. Runs against synthetic data with zero API spend (`MOCK_LLM=true`) — the architecture is real, and it runs end to end.
+**[agentic-ops-os](https://github.com/ericbagnes/agentic-ops-os)** — a working, end-to-end agentic operations pipeline, built as a case study rather than a slide deck. Inbound message → classification → knowledge-base retrieval → drafted reply → deterministic risk/approval gate → status tracking → audit log → eval suite → analytics dashboard. Runs against synthetic data with zero API spend (`MOCK_LLM=true`) — the architecture is real, and it runs end to end. CI runs the full pipeline on every push.
+
+**[digiprime-landing](https://github.com/ericbagnes/digiprime-landing)** — source for [digiprime.ai](https://digiprime.ai), the live site: a Cloudflare Worker serving the landing page, case studies, and a HubSpot-integrated contact form.
 
 ## How I build
 
