@@ -8,7 +8,7 @@ Founder of [DigiPrime](https://digiprime.ai), focused on AI automation and Cyber
 
 **[DigiPrime Command Center](https://app.digiprime.ai/)** — a conversation-led workspace that guides a visitor from a business outcome to a built and checked email/CRM demo. Includes approval drafts, scheduled follow-up, customer records and a saved connection plan.
 
-**[Source, architecture and 18 regression tests](https://github.com/ericbagnes/ai-systems-portfolio/tree/main/apps/digiprime-command-center)**. Ready for visitor testing; real customer delivery and paid production accounts are not active. Use a fictional business; no password or payment is required.
+**[Source, architecture and 22 regression tests](https://github.com/ericbagnes/ai-systems-portfolio/tree/main/apps/digiprime-command-center)**. Ready for visitor testing; real customer delivery and paid production accounts are not active. Use a fictional business; no password or payment is required.
 
 ## Explore the builds
 
