@@ -4,6 +4,12 @@ I build AI-powered business systems with Claude Code, Codex, Python, JavaScript 
 
 Founder of [DigiPrime](https://digiprime.ai), focused on AI automation and Cybersecurity. Based in the Philippines and working remotely.
 
+## Try my live app
+
+**[DigiPrime Command Center](https://app.digiprime.ai/)** — a conversation-led workspace that guides a visitor from a business outcome to a built and checked email/CRM demo. Includes approval drafts, scheduled follow-up, customer records and a saved connection plan.
+
+**[Source, architecture and 18 regression tests](https://github.com/ericbagnes/ai-systems-portfolio/tree/main/apps/digiprime-command-center)**. Ready for visitor testing; real customer delivery and paid production accounts are not active. Use a fictional business; no password or payment is required.
+
 ## Explore the builds
 
 **[AI systems portfolio — start here](https://github.com/ericbagnes/ai-systems-portfolio)**
@@ -12,6 +18,7 @@ A plain-English guide to what I built, what it does, what I verified and its cur
 
 | Project | What it does | Evidence |
 |---|---|---|
+| [DigiPrime Command Center](https://app.digiprime.ai/) | Guides business setup, builds and checks an email/CRM workflow, and supports approval review. | [Public application source and tests](https://github.com/ericbagnes/ai-systems-portfolio/tree/main/apps/digiprime-command-center). Cloud-hosted visitor demo; production integrations remain separate. |
 | [Agentic Operations OS](https://github.com/ericbagnes/agentic-ops-os) | Routes incoming messages through classification, retrieval, drafted responses, deterministic approval rules and tracked outcomes. | Runnable synthetic pipeline, evaluation harness, audit trail and dashboard. Mock evaluations are not live-model benchmarks. |
 | [Security assessment engine](https://github.com/ericbagnes/ai-systems-portfolio/tree/main/apps/digiprime-security-assessor) | Converts scoped offline evidence into prioritized findings and coverage-aware retests. | Python CLI, fictional fixtures, negative-case tests and HTML/JSON reports. No active scanning. |
 | [Retention analytics](https://github.com/ericbagnes/ai-systems-portfolio/blob/main/docs/retention.md) | Finds email journeys needing investigation while keeping currencies and periods separate. | Deterministic metrics and planted-signal tests on synthetic records. No claimed customer revenue lift. |
