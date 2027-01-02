@@ -1,5 +1,34 @@
 # Eric Bagnes
 
+### Software Engineer · AI Engineer
+
+I design, build and operate software that puts AI to work with tests, human approval and clear security boundaries. Based in the Philippines, working remotely.
+
+| Area | Tools I build with |
+|---|---|
+| Languages | Python, Go, JavaScript |
+| AI engineering | Claude API, Claude Code, Codex, agent workflows, retrieval, evaluation cases |
+| Cloud and data | Cloudflare Workers and Durable Objects, SQLite, Docker |
+| Delivery and security | GitHub Actions, pull request reviews, secret scanning, dependency gates |
+| Integrations | HubSpot, Gmail and Google APIs, Brevo, Telegram |
+
+## Now building: Nexa Interconnect
+
+Lead developer on a Bison Wireless project: self-hosted software, written in Go, that lets a data center connect its sites and offer customers "upload, run an approved task, download" on its own machines.
+
+**Status (January 2027): built and tested in a lab, not yet in production or for sale.**
+
+- **Working in the lab:** sign in with a second step, customer portal, operator console, guided site setup, signed releases and upgrades, email alerts and an audit log.
+- **Security work:** my own review plus an AI-assisted review, with reproduced findings fixed and covered by regression tests. This is not an independent audit.
+
+**Why it is waiting**
+
+1. **Real server trial.** Testing so far runs in containers on one laptop. Rented servers at separate sites need a hosting budget.
+2. **Resilience.** A second control server still has to be built and tested.
+3. **Outside checks.** An independent security review and legal terms come before any paying customer.
+
+The source is private. I am happy to walk through the design and engineering decisions in an interview.
+
 I build and operate AI-powered business systems with Python, JavaScript, APIs, Claude Code and Codex. My shipped work includes an SEO-optimized website and publishing pipeline, website-to-CRM intake, cloud email acknowledgments, booking integration, approved email workflows, campaign reporting and automation monitoring.
 
 Founder of [DigiPrime](https://digiprime.ai), focused on AI automation and Cybersecurity. Based in the Philippines and working remotely.
