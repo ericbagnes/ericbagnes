@@ -1,7 +1,5 @@
 # Eric Bagnes
 
-### Software Engineer · AI Engineer
-
 I design, build and operate software that puts AI to work with tests, human approval and clear security boundaries. Based in the Philippines, working remotely.
 
 | Area | Tools I build with |
