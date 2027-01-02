@@ -25,6 +25,8 @@ Lead developer on a Bison Wireless project: self-hosted software, written in Go,
 2. **Resilience.** A second control server still has to be built and tested.
 3. **Outside checks.** An independent security review and legal terms come before any paying customer.
 
+**[Read the Nexa Interconnect case study](https://digiprime.ai/case-studies/nexa-interconnect/)**, with screens from the lab build.
+
 The source is private. I am happy to walk through the design and engineering decisions in an interview.
 
 I build and operate AI-powered business systems with Python, JavaScript, APIs, Claude Code and Codex. My shipped work includes an SEO-optimized website and publishing pipeline, website-to-CRM intake, cloud email acknowledgments, booking integration, approved email workflows, campaign reporting and automation monitoring.
